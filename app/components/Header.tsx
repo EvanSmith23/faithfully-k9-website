@@ -24,6 +24,7 @@ const topLevelNav: { label: string; href: string }[] = [
 const applyLinks: { label: string; href: string }[] = [
   { label: "Service dog application", href: "/service-dog-application" },
   { label: "Therapy dog application", href: "/therapy-dog-application" },
+  { label: "Pet dog application", href: "/pet-dog-application" },
 ];
 
 function ApplyDropdown() {
@@ -67,7 +68,7 @@ function ApplyDropdown() {
           id="apply-menu"
           role="menu"
           aria-labelledby="apply-nav-trigger"
-          className="absolute right-0 top-full mt-1 min-w-[14rem] py-1.5 rounded-lg border border-fk9-border bg-fk9-surface shadow-lg z-[60]"
+          className="absolute right-0 top-full mt-1 min-w-[16rem] py-1.5 rounded-lg border border-fk9-border bg-fk9-surface shadow-lg z-[60]"
         >
           {applyLinks.map(({ label, href }) => (
             <li key={href} role="none">
