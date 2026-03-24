@@ -1,6 +1,8 @@
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import VideoCarousel from "./components/VideoCarousel";
+import StaffCarousel from "./board-and-staff/StaffCarousel";
+import { staff } from "./board-and-staff/staff";
 
 export default function Home() {
   return (
@@ -16,9 +18,12 @@ export default function Home() {
         </section>
 
         {/* Hero / Mission */}
-        <section className="bg-gradient-to-b from-fk9-muted to-background py-16 md:py-24">
+        <section
+          id="our-mission"
+          className="bg-gradient-to-b from-fk9-muted to-background py-16 md:py-24 scroll-mt-28"
+        >
           <div className="max-w-4xl mx-auto px-4 text-center">
-            <h2 className="section-heading mb-6">Mission Statement</h2>
+            <h2 className="section-heading mb-6">Our Mission</h2>
             <p className="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
               Empower an individual with a disability to train a dog as their service dog,
               transforming both their lives. Faithfully K9 trains individuals with PTSD,
@@ -33,7 +38,10 @@ export default function Home() {
         </section>
 
         {/* Who is Faithfully K9 */}
-        <section id="who-is-faithfully-k9" className="py-16 bg-fk9-surface">
+        <section
+          id="who-is-faithfully-k9"
+          className="py-16 bg-fk9-surface scroll-mt-28"
+        >
           <div className="max-w-4xl mx-auto px-4 text-center">
             <h3 className="text-xl font-bold text-fk9-primary mb-4">Thank You!</h3>
             <h4 className="text-lg font-semibold text-foreground mb-6">Who is Faithfully K9?</h4>
@@ -49,7 +57,7 @@ export default function Home() {
         </section>
 
         {/* About Us */}
-        <section id="about-us" className="py-16 bg-fk9-section">
+        <section id="about-us" className="py-16 bg-fk9-section scroll-mt-28">
           <div className="max-w-4xl mx-auto px-4">
             <h2 className="section-heading mb-8">About Us</h2>
             <p className="text-gray-700 leading-relaxed mb-6">
@@ -66,7 +74,7 @@ export default function Home() {
         </section>
 
         {/* Services */}
-        <section id="services" className="py-16 bg-fk9-surface">
+        <section id="services" className="py-16 bg-fk9-surface scroll-mt-28">
           <div className="max-w-5xl mx-auto px-4">
             <h2 className="section-heading mb-12">Our Services</h2>
             <div className="grid md:grid-cols-2 gap-8">
@@ -100,6 +108,19 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Our Team */}
+        <section id="our-team" className="py-16 bg-fk9-section scroll-mt-28">
+          <div className="max-w-4xl mx-auto px-4">
+            <h2 className="section-heading mb-4">Our Team</h2>
+            <p className="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+              Meet the experienced trainers and team behind Faithfully K9 Service Dogs, dedicated to
+              empowering individuals with disabilities and veterans through service dog and therapy
+              dog training.
+            </p>
+            <StaffCarousel staff={staff} />
+          </div>
+        </section>
+
         {/* Stats */}
         <section className="py-16 bg-fk9-teal text-foreground">
           <div className="max-w-4xl mx-auto px-4 flex flex-wrap justify-center gap-12 md:gap-16">
@@ -119,7 +140,7 @@ export default function Home() {
         </section>
 
         {/* Contact */}
-        <section id="contact-us" className="py-16 bg-fk9-section">
+        <section id="contact-us" className="py-16 bg-fk9-section scroll-mt-28">
           <div className="max-w-4xl mx-auto px-4 text-center">
             <h2 className="section-heading mb-8">Contact Us</h2>
             <p className="text-2xl font-bold text-foreground mb-2">
@@ -147,7 +168,7 @@ export default function Home() {
         </section>
 
         {/* Donate CTA */}
-        <section id="donate" className="py-16 bg-fk9-surface border-t border-fk9-border">
+        <section id="donate" className="py-16 bg-fk9-surface border-t border-fk9-border scroll-mt-28">
           <div className="max-w-2xl mx-auto px-4 text-center">
             <h2 className="text-xl font-bold text-fk9-primary mb-4">Donate</h2>
             <p className="text-gray-600 mb-6">
@@ -156,6 +177,19 @@ export default function Home() {
             </p>
             <a href="https://www.paypal.com" className="btn-primary" target="_blank" rel="noopener noreferrer">
               Donate with PayPal
+            </a>
+          </div>
+        </section>
+
+        <section id="tribute" className="py-16 bg-fk9-section border-t border-fk9-border scroll-mt-28">
+          <div className="max-w-2xl mx-auto px-4 text-center">
+            <h2 className="section-heading mb-4">Tribute</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+              Make a gift in honor or memory of someone special and support Faithfully K9&apos;s mission
+              to give hope where there was no hope.
+            </p>
+            <a href="#donate" className="btn-outline text-sm">
+              Give a tribute gift
             </a>
           </div>
         </section>
