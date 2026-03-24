@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Faithfully K9 theme – teal #6bd0d4, black, blue #2596be */
+:root {
+  /* Teal #6bd0d4 – main background; light tint for page */
+  --background: #e8f9fa;
+  --foreground: #000000;
+  --fk9-teal: #6bd0d4;
+  --fk9-teal-light: #a8e5e8;
+  --fk9-primary: #2596be;
+  --fk9-primary-dark: #1e7a9e;
+  --fk9-primary-light: #4aabce;
+  --fk9-muted: #d4f4f5;
+  --fk9-section: #c9f0f2;
+  --fk9-surface: #ffffff;
+  --fk9-border: #b8e8ea;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-fk9-teal: var(--fk9-teal);
+  --color-fk9-teal-light: var(--fk9-teal-light);
+  --color-fk9-primary: var(--fk9-primary);
+  --color-fk9-primary-dark: var(--fk9-primary-dark);
+  --color-fk9-primary-light: var(--fk9-primary-light);
+  --color-fk9-muted: var(--fk9-muted);
+  --color-fk9-section: var(--fk9-section);
+  --color-fk9-surface: var(--fk9-surface);
+  --color-fk9-border: var(--fk9-border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Section headings – all caps, blue */
+.section-heading {
+  @apply text-2xl md:text-3xl font-bold tracking-wide text-fk9-primary uppercase text-center;
+}
+
+/* CTA buttons – blue */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg bg-fk9-primary px-6 py-3 text-white font-semibold shadow-sm transition-colors hover:bg-fk9-primary-dark focus:outline-none focus:ring-2 focus:ring-fk9-primary focus:ring-offset-2;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-lg border-2 border-fk9-primary px-6 py-3 text-fk9-primary font-semibold transition-colors hover:bg-fk9-muted focus:outline-none focus:ring-2 focus:ring-fk9-primary focus:ring-offset-2;
+}
